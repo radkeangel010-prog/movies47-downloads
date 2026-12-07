@@ -1,0 +1,17 @@
+{
+  "versionCode": 20,
+  "versionName": "1.8.0",
+  "notes": "M3U link setup with automatic provider compatibility, customer-linked devices and pause controls, plus automatic and manual app-update checks. Your activation code and playlists are kept.",
+  "editions": {
+    "mobile": {
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.8.0/movies47-mobile.apk",
+      "sha256": "5c9dd54c8142bbbd21a2fe96a391f4985124ae830b549e36ee1d4fbe5e95a6d6",
+      "size": 4751905
+    },
+    "tv": {
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.8.0/movies47-tv.apk",
+      "sha256": "e3a70be43f2af4b0469542319a17b3ffe406beee597b6c64417d0c779981c3f4",
+      "size": 4756001
+    }
+  }
+}
