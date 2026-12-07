@@ -1,17 +1,17 @@
 {
-  "versionCode": 20,
-  "versionName": "1.8.0",
-  "notes": "M3U link setup with automatic provider compatibility, customer-linked devices and pause controls, plus automatic and manual app-update checks. Your activation code and playlists are kept.",
+  "versionCode": 21,
+  "versionName": "1.9.0",
+  "notes": "Mobile Continue watching, resume/restart and grouped history; responsive channel cards; distinct Lite and Standard browsing; swipe navigation on mobile; TV Down hides controls; update history and panel update checks. Activation codes and playlists are kept.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.8.0/movies47-mobile.apk",
-      "sha256": "5c9dd54c8142bbbd21a2fe96a391f4985124ae830b549e36ee1d4fbe5e95a6d6",
-      "size": 4751905
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.9.0/movies47-mobile.apk",
+      "sha256": "a0d5819fe9373646aa49c39c299dab2817050bb4b43027845a3e5074b0406c0a",
+      "size": 4764362
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.8.0/movies47-tv.apk",
-      "sha256": "e3a70be43f2af4b0469542319a17b3ffe406beee597b6c64417d0c779981c3f4",
-      "size": 4756001
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.9.0/movies47-tv.apk",
+      "sha256": "443682ac3319c66b65928285ec4c90e833c2577dde252b95087bf583046930c7",
+      "size": 4764362
     }
   }
 }
