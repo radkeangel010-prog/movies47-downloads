@@ -1,17 +1,17 @@
 {
-  "versionCode": 21,
-  "versionName": "1.9.0",
-  "notes": "Mobile Continue watching, resume/restart and grouped history; responsive channel cards; distinct Lite and Standard browsing; swipe navigation on mobile; TV Down hides controls; update history and panel update checks. Activation codes and playlists are kept.",
+  "versionCode": 22,
+  "versionName": "1.10.0",
+  "notes": "Faster saved-library loading; dedicated category reads; Sports subcategories; Standard, Lite and new Super Lite TV modes; redesigned playback settings; bounded UHD decoder recovery; hide Home items, remove history and Incognito watching. Keeps activation and playlists.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.9.0/movies47-mobile.apk",
-      "sha256": "a0d5819fe9373646aa49c39c299dab2817050bb4b43027845a3e5074b0406c0a",
-      "size": 4764362
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.10.0/movies47-mobile.apk",
+      "sha256": "549b0deaf345defc04145e3bfe5c79d66dbe5464f6d6ab237f0fe3e8328d6c82",
+      "size": 4768458
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.9.0/movies47-tv.apk",
-      "sha256": "443682ac3319c66b65928285ec4c90e833c2577dde252b95087bf583046930c7",
-      "size": 4764362
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.10.0/movies47-tv.apk",
+      "sha256": "74e314244d680e087dc72187a7c0922c6bf270439a47ba349e69aba16d1f7f38",
+      "size": 4768458
     }
   }
 }
