@@ -1,17 +1,17 @@
 {
-  "versionCode": 23,
-  "versionName": "1.11.0",
-  "notes": "English, French, German and Arabic app languages. Choose in Settings or before activation. Arabic navigation and programme guide support right-to-left layout. Keeps your activation code, playlists and saved viewing progress.",
+  "versionCode": 24,
+  "versionName": "1.11.1",
+  "notes": "Playback profiles for freezing video and black screens. Decoder recovery tries a compatibility queue before excluding a codec. TV Watch buttons now have a red background with a clear focus outline. Keeps activation codes, playlists and viewing progress.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.0/movies47-mobile.apk",
-      "sha256": "0dfad9c125b2b1764ec24cdc917ffa2e2f318c09f46ee4c8a57257f12ce07031",
-      "size": 4813627
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.1/movies47-mobile.apk",
+      "sha256": "02a337570330582303e6aa98225a363431ded6fecbbc27d7d16e863e019b8be8",
+      "size": 4817723
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.0/movies47-tv.apk",
-      "sha256": "aaee57bab417b15a6a48f6bacc5277613e4ae3147f9050a04472726fd4fb5d40",
-      "size": 4813627
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.1/movies47-tv.apk",
+      "sha256": "7d325b16f7478acd75e28c97362029f458b24857c0abbfaf812b0ef540401590",
+      "size": 4817723
     }
   }
 }
