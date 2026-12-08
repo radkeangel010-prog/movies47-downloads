@@ -1,8 +1,10 @@
 # Movies47 for Samsung and LG
 
-Version 1.10.0 is an initial **developer edition**, separate from the Android APK. Target Samsung Tizen 7+ (2023+) and LG webOS 23+ (2023+) first. Older TVs are not certified, and codecs vary by model even within these versions.
+Version 1.11.0 is an initial **developer edition**, separate from the Android APK. Target Samsung Tizen 7+ (2023+) and LG webOS 23+ (2023+) first. Older TVs are not certified, and codecs vary by model even within these versions.
 
 The shared interface supports panel activation, assigned M3U/Xtream playlists, Live/Movie/Series browsing, details and episode queues, resume/restart, favourites, local history, incognito and Standard/Lite/Super Lite modes. Samsung uses AVPlay; LG uses its HTML media implementation. No provider credentials are embedded in the packages.
+
+Choose **Settings → App language** for English, French, German or Arabic. You can also choose a language on the activation screen. Arabic uses a right-to-left interface; provider titles and descriptions remain unchanged.
 
 ## Build and checks
 
@@ -10,8 +12,8 @@ Use the hosted `Samsung and LG validation` workflow in this repository. It insta
 
 The output contains:
 
-- `movies47-webos-1.10.0.ipk`: LG developer installation package.
-- `movies47-tizen-unsigned-1.10.0.wgt`: Samsung package **requiring developer signing before installation**.
+- `movies47-webos-1.11.0.ipk`: LG developer installation package.
+- `movies47-tizen-unsigned-1.11.0.wgt`: Samsung package **requiring developer signing before installation**.
 
 These checks exercise the shared interface and a mocked Samsung API. They do not certify AVPlay on a Samsung TV, LG codecs, DRM, HDR or provider-specific 4K playback.
 
@@ -28,7 +30,7 @@ The unsigned WGT is not a one-click consumer installer. Store distribution requi
 
 1. Sign in to LG's Developer Mode app on the TV and enable Developer Mode and Key Server.
 2. On the development computer, use the webOS CLI to add the TV and obtain its key (`ares-setup-device`, then `ares-novacom --device <tv> --getkey`).
-3. Run `ares-install --device <tv> movies47-webos-1.10.0.ipk`, then `ares-launch --device <tv> com.movies47.tv`.
+3. Run `ares-install --device <tv> movies47-webos-1.11.0.ipk`, then `ares-launch --device <tv> com.movies47.tv`.
 4. Pair the displayed code in the Movies47 panel. Link the new device to the customer's existing record.
 
 Developer Mode sessions expire unless extended. Public installation and updates require LG store distribution and review.

@@ -1,17 +1,17 @@
 {
-  "versionCode": 22,
-  "versionName": "1.10.0",
-  "notes": "Faster saved-library loading; dedicated category reads; Sports subcategories; Standard, Lite and new Super Lite TV modes; redesigned playback settings; bounded UHD decoder recovery; hide Home items, remove history and Incognito watching. Keeps activation and playlists.",
+  "versionCode": 23,
+  "versionName": "1.11.0",
+  "notes": "English, French, German and Arabic app languages. Choose in Settings or before activation. Arabic navigation and programme guide support right-to-left layout. Keeps your activation code, playlists and saved viewing progress.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.10.0/movies47-mobile.apk",
-      "sha256": "549b0deaf345defc04145e3bfe5c79d66dbe5464f6d6ab237f0fe3e8328d6c82",
-      "size": 4768458
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.0/movies47-mobile.apk",
+      "sha256": "0dfad9c125b2b1764ec24cdc917ffa2e2f318c09f46ee4c8a57257f12ce07031",
+      "size": 4813627
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.10.0/movies47-tv.apk",
-      "sha256": "74e314244d680e087dc72187a7c0922c6bf270439a47ba349e69aba16d1f7f38",
-      "size": 4768458
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.0/movies47-tv.apk",
+      "sha256": "aaee57bab417b15a6a48f6bacc5277613e4ae3147f9050a04472726fd4fb5d40",
+      "size": 4813627
     }
   }
 }
