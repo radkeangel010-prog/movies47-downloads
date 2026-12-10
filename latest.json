@@ -1,16 +1,16 @@
 {
-  "versionCode": 24,
-  "versionName": "1.11.1",
-  "notes": "Playback profiles for freezing video and black screens. Decoder recovery tries a compatibility queue before excluding a codec. TV Watch buttons now have a red background with a clear focus outline. Keeps activation codes, playlists and viewing progress.",
+  "versionCode": 25,
+  "versionName": "1.11.2",
+  "notes": "Automatic reconnection for ended or stalled live streams with bounded backoff; recovery for frozen or heavily dropped video after playback starts; portrait HD decoder fallback; Pause cancels retries and movie/episode positions survive recovery. English, French, German and Arabic messages.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.1/movies47-mobile.apk",
-      "sha256": "02a337570330582303e6aa98225a363431ded6fecbbc27d7d16e863e019b8be8",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.2/movies47-mobile.apk",
+      "sha256": "8dfa9800eddbbe66b65c40005349eac5967f5f0226c00c0e5aadec425383399b",
       "size": 4817723
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.1/movies47-tv.apk",
-      "sha256": "7d325b16f7478acd75e28c97362029f458b24857c0abbfaf812b0ef540401590",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.2/movies47-tv.apk",
+      "sha256": "8272ce103c65a005a301b42a94a7907f0ca06ba99c2d84be8ba01c10ae6bfb4d",
       "size": 4817723
     }
   }
