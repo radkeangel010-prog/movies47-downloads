@@ -1,17 +1,17 @@
 {
-  "versionCode": 25,
-  "versionName": "1.11.2",
-  "notes": "Automatic reconnection for ended or stalled live streams with bounded backoff; recovery for frozen or heavily dropped video after playback starts; portrait HD decoder fallback; Pause cancels retries and movie/episode positions survive recovery. English, French, German and Arabic messages.",
+  "versionCode": 26,
+  "versionName": "1.11.3",
+  "notes": "Faster live TS startup without duration scans; explicit Modern decoding on older Android; the same bounded fullscreen buffer in Lite and Standard. Routine catalogue downloads yield to playback while panel access checks continue. Keeps activation, playlists and saved viewing positions.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.2/movies47-mobile.apk",
-      "sha256": "8dfa9800eddbbe66b65c40005349eac5967f5f0226c00c0e5aadec425383399b",
-      "size": 4817723
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.3/movies47-mobile.apk",
+      "sha256": "1331d58671bc760dc321fe0c403cecb3a8c0ce9da694aec442eda505cdd16ed6",
+      "size": 4821819
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.2/movies47-tv.apk",
-      "sha256": "8272ce103c65a005a301b42a94a7907f0ca06ba99c2d84be8ba01c10ae6bfb4d",
-      "size": 4817723
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.3/movies47-tv.apk",
+      "sha256": "e96fbacabfd390790703eb0a868409dfe819292547d947b6648b1be0a636dab6",
+      "size": 4821819
     }
   }
 }
