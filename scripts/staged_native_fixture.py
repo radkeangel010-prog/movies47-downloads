@@ -14,7 +14,7 @@ runtime = folder / "runtime"
 allowed = {
     "android/app/build/outputs/apk/tv/debug/app-tv-debug.apk",
     "android/app/build/outputs/apk/androidTest/tv/debug/app-tv-debug-androidTest.apk",
-    "scripts/ci_android_tests.py", "scripts/fixture_server.py", ".tools/sample.mp4",
+    "scripts/ci_android_tests.py", "scripts/fixture_server.py",
 }
 
 def gh(*args):
@@ -45,6 +45,14 @@ if sys.argv[1] == "prepare":
     assert found == allowed
     # These are a matching ephemeral-debug-signed app/test pair. No release-signed
     # instrumentation, application source, customer data or signing keys are used.
+    media = runtime / ".tools/sample.mp4"
+    media.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                    "-f", "lavfi", "-i", "color=c=navy:size=320x180:rate=24",
+                    "-f", "lavfi", "-i", "sine=frequency=440:duration=30", "-t", "30",
+                    "-c:v", "libx264", "-threads", "2", "-preset", "ultrafast",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-ac", "2",
+                    "-movflags", "+faststart", str(media)], check=True, timeout=120)
     log = runtime / ".tools/fixture.log"
     with log.open("wb") as output:
         subprocess.Popen([sys.executable, str(runtime / "scripts/fixture_server.py")],

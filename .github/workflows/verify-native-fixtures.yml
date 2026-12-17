@@ -27,6 +27,15 @@ jobs:
       BUNDLE_SHA: ${{ inputs.sha256 }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Prepare the synthetic media encoder
+        run: |
+          if ! command -v ffmpeg; then
+            if [ -f /etc/apt/sources.list.d/ubuntu.sources ]; then
+              sudo sed -i 's|http://azure.archive.ubuntu.com/ubuntu|http://archive.ubuntu.com/ubuntu|g' /etc/apt/sources.list.d/ubuntu.sources
+            fi
+            sudo apt-get -o Acquire::http::Timeout=30 -o Acquire::Retries=2 update -qq
+            sudo apt-get -o Acquire::http::Timeout=30 -o Acquire::Retries=2 install -y --no-install-recommends ffmpeg
+          fi
       - name: Prepare the frozen compiled fixtures
         run: python3 scripts/staged_native_fixture.py prepare
       - name: Enable the disposable emulator
