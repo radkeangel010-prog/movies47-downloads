@@ -1,0 +1,70 @@
+name: Stage signed Android release
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing unpublished release tag
+        required: true
+      bundle:
+        description: Compressed signed APK bundle in that draft
+        required: true
+      mobile_sha:
+        description: Expected SHA-256 of the signed Mobile APK
+        required: true
+      tv_sha:
+        description: Expected SHA-256 of the signed TV APK
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: stage-android-release-${{ inputs.tag }}
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_TAG: ${{ inputs.tag }}
+      BUNDLE_NAME: ${{ inputs.bundle }}
+      MOBILE_SHA: ${{ inputs.mobile_sha }}
+      TV_SHA: ${{ inputs.tv_sha }}
+    steps:
+      - name: Validate and unpack the frozen signed packages
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,re,subprocess,tarfile
+          from pathlib import Path
+          repo=os.environ['GITHUB_REPOSITORY'];tag=os.environ['RELEASE_TAG'];name=os.environ['BUNDLE_NAME'];version=tag[1:]
+          assert re.fullmatch(r'v\d+\.\d+\.\d+',tag)
+          assert re.fullmatch(r'upgrade-'+re.escape(version)+r'-[a-f0-9]{7}\.tar\.xz',name)
+          expected={edition:os.environ[edition.upper()+'_SHA'] for edition in ['mobile','tv']}
+          assert all(re.fullmatch('[a-f0-9]{64}',value) for value in expected.values())
+          def gh(*args):return subprocess.check_output(['gh',*args],text=True)
+          assert json.loads(gh('release','view',tag,'--repo',repo,'--json','isDraft'))['isDraft']
+          gh('release','download',tag,'--repo',repo,'--pattern',name,'--dir','bundle')
+          allowed={f'movies47-{edition}-{version}.apk':edition for edition in expected};found=set()
+          with tarfile.open(Path('bundle')/name) as archive:
+            for entry in archive:
+              assert entry.isfile() and entry.name in allowed and entry.name not in found and entry.size<200*1024*1024
+              raw=archive.extractfile(entry).read();edition=allowed[entry.name]
+              assert hashlib.sha256(raw).hexdigest()==expected[edition]
+              Path('movies47-'+edition+'.apk').write_bytes(raw);found.add(entry.name)
+          assert found==set(allowed)
+          print('Both frozen signed package hashes verified. No signing key is used by this workflow.')
+          PY
+      - name: Stage canonical APK assets
+        run: gh release upload "$RELEASE_TAG" movies47-mobile.apk movies47-tv.apk --repo "$GITHUB_REPOSITORY" --clobber
+      - name: Verify the draft and remove its transport bundle
+        run: |
+          python3 - <<'PY'
+          import json,os,subprocess
+          repo=os.environ['GITHUB_REPOSITORY'];tag=os.environ['RELEASE_TAG'];name=os.environ['BUNDLE_NAME']
+          def gh(*args):return subprocess.check_output(['gh',*args],text=True)
+          release=json.loads(gh('release','view',tag,'--repo',repo,'--json','isDraft,assets'));assert release['isDraft']
+          assets={item['name']:item for item in release['assets']}
+          for edition in ['mobile','tv']:
+            assert assets['movies47-'+edition+'.apk']['digest']=='sha256:'+os.environ[edition.upper()+'_SHA']
+          gh('api','--method','DELETE','repos/'+repo+'/releases/assets/'+str(assets[name]['id']))
+          print('Both canonical APKs verified; the release remains unpublished.')
+          PY
