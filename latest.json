@@ -1,17 +1,35 @@
 {
-  "versionCode": 28,
-  "versionName": "1.11.5",
-  "notes": "Compatible audio fallback for AC-3, E-AC-3, DTS and TrueHD. Safer automatic video recovery on older Android, including codec state failures and slow-buffer startup. Preserved movie resume positions and recovery when a video ends without showing a picture. Activation, playlists and saved preferences are preserved.",
+  "versionCode": 29,
+  "versionName": "1.12.0",
+  "notes": "Faster catalogue filters and cached movie/series details. Tablet category groups, clearer Continue artwork and a compact Search icon with clear and close actions. Optional startup update prompts, per-playlist status and customer follow-ups. Measured video output and media speed with bounded recovery for sustained slow UHD playback. Activation, playlists and history are preserved.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.5/movies47-mobile.apk",
-      "sha256": "f372836ff8b3ebe03f9afc7f8e83fda8f6c72624957aa2ff7aa10dc40289aada",
-      "size": 29140546
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.12.0/movies47-mobile.apk",
+      "sha256": "e3e8c74178b6817e72bda055e0d29173515c86e18a883f07f32d80f29a6fab77",
+      "size": 29161026
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.11.5/movies47-tv.apk",
-      "sha256": "184d021577b46eb115ea2fbc39bb3d635bec64724ddb602793d7e5968113956f",
-      "size": 29140546
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.12.0/movies47-tv.apk",
+      "sha256": "2f3aff25f0f15dad12adcd5d7f81dc569baa5edd1b8be25a437e37f68a6a285c",
+      "size": 29161026
+    }
+  },
+  "platforms": {
+    "webos": {
+      "versionCode": 29,
+      "versionName": "1.12.0",
+      "notes": "Compact Search action, saved catalogue details, playlist problem reporting and optional startup update notices. This developer edition uses the original installation method; Samsung signing and LG Developer Mode are still required. Physical TV codecs and older models need device testing.",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.12.0/com.movies47.tv_1.12.0_all.ipk",
+      "sha256": "b156548111cdd0dacc45debc37f2baa385393dfca94850d5b20f6e17541207bd",
+      "size": 73224
+    },
+    "tizen": {
+      "versionCode": 29,
+      "versionName": "1.12.0",
+      "notes": "Compact Search action, saved catalogue details, playlist problem reporting and optional startup update notices. This developer edition uses the original installation method; Samsung signing and LG Developer Mode are still required. Physical TV codecs and older models need device testing.",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.12.0/movies47-tizen-unsigned-1.12.0.wgt",
+      "sha256": "0775d45ce6f657835b5c0aa593f88befb88aa97ff9b90d489bbcd7ca23efa5a4",
+      "size": 77275
     }
   }
 }
