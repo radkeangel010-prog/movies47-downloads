@@ -1,17 +1,17 @@
 {
-  "versionCode": 29,
-  "versionName": "1.12.0",
-  "notes": "Faster catalogue filters and cached movie/series details. Tablet category groups, clearer Continue artwork and a compact Search icon with clear and close actions. Optional startup update prompts, per-playlist status and customer follow-ups. Measured video output and media speed with bounded recovery for sustained slow UHD playback. Activation, playlists and history are preserved.",
+  "versionCode": 30,
+  "versionName": "1.13.0",
+  "notes": "Device-local watching profiles with names, avatars, optional passwords and startup choice. Separate history, favourites, viewing preferences and suggestions. TV History with selected or date/time removal; profile Incognito. Watch now waits for episodes, Retry shows feedback, cached titles avoid optional detail delays, large seasons keep a compact cache and abandoned requests are cancelled. Lightweight phone and TV motion respects system and user settings. Activation, playlists and existing progress are preserved.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.12.0/movies47-mobile.apk",
-      "sha256": "e3e8c74178b6817e72bda055e0d29173515c86e18a883f07f32d80f29a6fab77",
-      "size": 29161026
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.13.0/movies47-mobile.apk",
+      "sha256": "6b9facede0156cec72f1ee68cf754f81a6a2a3a8f52663c6ecf607bb372e2007",
+      "size": 29197890
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.12.0/movies47-tv.apk",
-      "sha256": "2f3aff25f0f15dad12adcd5d7f81dc569baa5edd1b8be25a437e37f68a6a285c",
-      "size": 29161026
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.13.0/movies47-tv.apk",
+      "sha256": "2d6b6e134ec69b1ab3a86d25601aa0f23570c73f9a389936bce2a8480c845407",
+      "size": 29197890
     }
   },
   "platforms": {
