@@ -65,6 +65,7 @@ jobs:
           assets={item['name']:item for item in release['assets']}
           for edition in ['mobile','tv']:
             assert assets['movies47-'+edition+'.apk']['digest']=='sha256:'+os.environ[edition.upper()+'_SHA']
-          gh('api','--method','DELETE','repos/'+repo+'/releases/assets/'+str(assets[name]['id']))
+          asset_url=assets[name]['apiUrl'];assert asset_url.startswith('https://api.github.com/repos/'+repo+'/releases/assets/')
+          gh('api','--method','DELETE',asset_url)
           print('Both canonical APKs verified; the release remains unpublished.')
           PY
