@@ -41,16 +41,7 @@ jobs:
       - name: Enable the disposable emulator
         run: sudo chmod a+rw /dev/kvm
       - name: Run focused TV profile, loading and cache checks
-        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d
-        with:
-          api-level: 35
-          target: default
-          profile: pixel_2
-          arch: x86_64
-          ram-size: 2048M
-          disk-size: 4096M
-          emulator-options: -no-window -gpu software -no-snapshot -noaudio -no-boot-anim -no-metrics
-          script: python3 .qa-native/runtime/scripts/ci_android_tests.py tv profiles-tv
+        run: python3 .qa-native/runtime/scripts/ci_tv_emulator.py profiles-tv
       - name: Retain temporary fixture evidence
         if: always() && !cancelled()
         run: python3 scripts/staged_native_fixture.py collect

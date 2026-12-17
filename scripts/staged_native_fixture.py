@@ -14,7 +14,7 @@ runtime = folder / "runtime"
 allowed = {
     "android/app/build/outputs/apk/tv/debug/app-tv-debug.apk",
     "android/app/build/outputs/apk/androidTest/tv/debug/app-tv-debug-androidTest.apk",
-    "scripts/ci_android_tests.py", "scripts/fixture_server.py",
+    "scripts/ci_android_tests.py", "scripts/ci_tv_emulator.py", "scripts/fixture_server.py",
 }
 
 def gh(*args):
