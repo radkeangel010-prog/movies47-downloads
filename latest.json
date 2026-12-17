@@ -1,17 +1,17 @@
 {
-  "versionCode": 30,
-  "versionName": "1.13.0",
-  "notes": "Device-local watching profiles with names, avatars, optional passwords and startup choice. Separate history, favourites, viewing preferences and suggestions. TV History with selected or date/time removal; profile Incognito. Watch now waits for episodes, Retry shows feedback, cached titles avoid optional detail delays, large seasons keep a compact cache and abandoned requests are cancelled. Lightweight phone and TV motion respects system and user settings. Activation, playlists and existing progress are preserved.",
+  "versionCode": 31,
+  "versionName": "1.14.0",
+  "notes": "A clearer profile chooser with separate management and current-password checks for protected edits. Startup choice is in Settings, with readable controls and TV remote focus. Translated provider support messages show safe details for your administrator; confirmed account and VPN restrictions stop repeated retries. Channel-unavailable errors stay inline. Activation, playlists, profiles and history are preserved.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.13.0/movies47-mobile.apk",
-      "sha256": "6b9facede0156cec72f1ee68cf754f81a6a2a3a8f52663c6ecf607bb372e2007",
-      "size": 29197890
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.14.0/movies47-mobile.apk",
+      "sha256": "8b80f9fbe240b66bc7d9870a70d6dd85efd2a0547eff37b44f82321da3a2e3e2",
+      "size": 29206082
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.13.0/movies47-tv.apk",
-      "sha256": "2d6b6e134ec69b1ab3a86d25601aa0f23570c73f9a389936bce2a8480c845407",
-      "size": 29197890
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.14.0/movies47-tv.apk",
+      "sha256": "def88e242ae6a3e8400e966b1e35c234036d51d64ce045b05f2e26f8eaeac2ec",
+      "size": 29206082
     }
   },
   "platforms": {
