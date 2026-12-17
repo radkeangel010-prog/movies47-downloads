@@ -1,0 +1,57 @@
+name: Verify signed Android upgrades
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Staged release tag
+        required: true
+      mobile_sha:
+        description: Frozen Mobile APK SHA-256
+        required: true
+      tv_sha:
+        description: Frozen TV APK SHA-256
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: verify-android-upgrades-${{ inputs.tag }}
+  cancel-in-progress: false
+jobs:
+  upgrade:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: [mobile, tv]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_TAG: ${{ inputs.tag }}
+      MOBILE_SHA: ${{ inputs.mobile_sha }}
+      TV_SHA: ${{ inputs.tv_sha }}
+      EDITION: ${{ matrix.edition }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Download and verify the release APKs
+        run: python3 scripts/verify_android_upgrades.py download
+      - name: Enable the disposable emulator
+        run: sudo chmod a+rw /dev/kvm
+      - name: Install over both previous releases
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d
+        with:
+          api-level: 35
+          target: default
+          profile: pixel_2
+          arch: x86_64
+          ram-size: 2048M
+          disk-size: 4096M
+          emulator-options: -no-window -gpu software -no-snapshot -noaudio -no-boot-anim -no-metrics
+          script: python3 scripts/verify_android_upgrades.py test
+      - name: Save fixture evidence
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: signed-upgrades-${{ matrix.edition }}
+          retention-days: 3
+          path: .qa-upgrade/${{ matrix.edition }}/evidence
