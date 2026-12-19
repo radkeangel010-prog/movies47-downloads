@@ -1,16 +1,16 @@
 {
   "versionCode": 33,
   "versionName": "1.15.0",
-  "notes": "Mobile/tablet: clearer tabs, one search clear button, icon menus, visible refresh and categories, gentler scrolling, complete filtered-history selection, and customer-chosen library rotation. Video stays available in landscape. The Play Protect warning reported for1.14.1 remains unresolved; this update does not claim clearance. Keep protection enabled.",
+  "notes": "Mobile/tablet: clearer tabs, one search clear button, icon menus, visible refresh and categories, gentler scrolling, complete filtered-history selection, and customer-chosen library rotation. Video stays available in landscape. The Play Protect warning reported for 1.14.1 remains unresolved; this update does not claim clearance. Keep protection enabled.",
   "editions": {
     "mobile": {
       "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.15.0/movies47-mobile.apk",
-      "sha256": "4f59607bd4ad991d32615cb279811857331c3dc3f6c809334c903929f752dfa7",
+      "sha256": "9a06993e0362c8af1a08bf910b56caa8397427ab38dc629f1543dda320722ab4",
       "size": 29226562
     },
     "tv": {
       "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.15.0/movies47-tv.apk",
-      "sha256": "e0809dd59329a967f45410528f7658d06b544411882524b3de3a3ad0277533e2",
+      "sha256": "1c1bdef7637e34ffe0ace37cbff844f7d556fcaf343f120c29405021292b4bf6",
       "size": 29226562
     }
   },
