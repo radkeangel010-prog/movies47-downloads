@@ -1,17 +1,17 @@
 {
-  "versionCode": 32,
-  "versionName": "1.14.1",
-  "notes": "Live TV recovers at the live edge and restores its retry allowance after sustained healthy playback. Channel changes release the previous stream promptly and no longer wait behind channel-list queries. Watch in incognito is available in the profile chooser, with existing password checks and saved history kept. Activation, playlists and device-local profiles are preserved.",
+  "versionCode": 33,
+  "versionName": "1.15.0",
+  "notes": "Mobile/tablet: clearer tabs, one search clear button, icon menus, visible refresh and categories, gentler scrolling, complete filtered-history selection, and customer-chosen library rotation. Video stays available in landscape. The Play Protect warning reported for1.14.1 remains unresolved; this update does not claim clearance. Keep protection enabled.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.14.1/movies47-mobile.apk",
-      "sha256": "1737d5a4868cbd4b606b6e7d85e60f791861b7e8d9d237c6c20778b4dd1cd30c",
-      "size": 29206082
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.15.0/movies47-mobile.apk",
+      "sha256": "4f59607bd4ad991d32615cb279811857331c3dc3f6c809334c903929f752dfa7",
+      "size": 29226562
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.14.1/movies47-tv.apk",
-      "sha256": "7a04d332df11421ff0e41267abe12e1778ba67900514a869b3f14ae4e4e49bfc",
-      "size": 29206082
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.15.0/movies47-tv.apk",
+      "sha256": "e0809dd59329a967f45410528f7658d06b544411882524b3de3a3ad0277533e2",
+      "size": 29226562
     }
   },
   "platforms": {
