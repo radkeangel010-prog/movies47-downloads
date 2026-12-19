@@ -1,16 +1,16 @@
 {
-  "versionCode": 31,
-  "versionName": "1.14.0",
-  "notes": "A clearer profile chooser with separate management and current-password checks for protected edits. Startup choice is in Settings, with readable controls and TV remote focus. Translated provider support messages show safe details for your administrator; confirmed account and VPN restrictions stop repeated retries. Channel-unavailable errors stay inline. Activation, playlists, profiles and history are preserved.",
+  "versionCode": 32,
+  "versionName": "1.14.1",
+  "notes": "Live TV recovers at the live edge and restores its retry allowance after sustained healthy playback. Channel changes release the previous stream promptly and no longer wait behind channel-list queries. Watch in incognito is available in the profile chooser, with existing password checks and saved history kept. Activation, playlists and device-local profiles are preserved.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.14.0/movies47-mobile.apk",
-      "sha256": "8b80f9fbe240b66bc7d9870a70d6dd85efd2a0547eff37b44f82321da3a2e3e2",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.14.1/movies47-mobile.apk",
+      "sha256": "1737d5a4868cbd4b606b6e7d85e60f791861b7e8d9d237c6c20778b4dd1cd30c",
       "size": 29206082
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.14.0/movies47-tv.apk",
-      "sha256": "def88e242ae6a3e8400e966b1e35c234036d51d64ce045b05f2e26f8eaeac2ec",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.14.1/movies47-tv.apk",
+      "sha256": "7a04d332df11421ff0e41267abe12e1778ba67900514a869b3f14ae4e4e49bfc",
       "size": 29206082
     }
   },
