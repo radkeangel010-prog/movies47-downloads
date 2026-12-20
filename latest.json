@@ -1,16 +1,16 @@
 {
-  "versionCode": 33,
-  "versionName": "1.15.0",
-  "notes": "Mobile/tablet: clearer tabs, one search clear button, icon menus, visible refresh and categories, gentler scrolling, complete filtered-history selection, and customer-chosen library rotation. Video stays available in landscape. The Play Protect warning reported for 1.14.1 remains unresolved; this update does not claim clearance. Keep protection enabled.",
+  "versionCode": 34,
+  "versionName": "1.16.0",
+  "notes": "More room for featured cards; one bottom category action and full-height categories in short landscape windows. Automatic video decoding prefers hardware after format ranking. Optional audio boost and one-time memory-based mode setup. Keep Play Protect enabled; its reported classification remains unresolved.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.15.0/movies47-mobile.apk",
-      "sha256": "9a06993e0362c8af1a08bf910b56caa8397427ab38dc629f1543dda320722ab4",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.16.0/movies47-mobile.apk",
+      "sha256": "b135935addf324c44d27899b4fa6c60b86f89e5eaf94f1b641adb5f5b7a955be",
       "size": 29226562
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.15.0/movies47-tv.apk",
-      "sha256": "1c1bdef7637e34ffe0ace37cbff844f7d556fcaf343f120c29405021292b4bf6",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.16.0/movies47-tv.apk",
+      "sha256": "a8ec23520848fac656a75e2c388a2271a5c815aa4f5d682eb62ad5caaa2db620",
       "size": 29226562
     }
   },
