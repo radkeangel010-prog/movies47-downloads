@@ -1,16 +1,16 @@
 {
   "versionCode": 35,
   "versionName": "1.17.0",
-  "notes": "- Keep the existing package/signing identity and user-confirmed in-app updates.\n- Official HTTPS metadata/APK sources and redirects; package, certificate, SHA256, size and expected-version verification before installing.\n- Show release notes before downloading; administrator requests ask Check now/Later.\n- Explain essential connections before activation/library traffic. Optional diagnostics start off and can be changed in Settings; no new MAC collection.\n- Server enforces the diagnostic choice. API36 with Android6 minimum retained; pinned dependency security patch.\n\nPlay Protect's reported harmful-app classification remains unresolved. This release is not Google clearance. Keep Play Protect enabled; do not override a harmful-app warning. Capture its More details text and the exact version if blocked. Physical UHD/audio behavior still needs device measurements; this phase does not promise new 4K/8K support.",
+  "notes": "- Keep the existing package/signing identity and user-confirmed in-app updates.\n- Official HTTPS metadata/APK sources and redirects; package, certificate, SHA256, size and expected-version verification before installing.\n- Show release notes before downloading; administrator requests ask Check now/Later.\n- Explain essential connections before activation/library traffic. Optional diagnostics start off and can be changed in Settings; no new MAC collection.\n- Server enforces the diagnostic choice. API36 with Android6 minimum retained; pinned dependency security patch.\n\n- Preserve the selected app language after orientation/configuration changes on older Android devices.\n\nPlay Protect's reported harmful-app classification remains unresolved. This release is not Google clearance. Keep Play Protect enabled; do not override a harmful-app warning. Capture its More details text and the exact version if blocked. Physical UHD/audio behavior still needs device measurements; this phase does not promise new 4K/8K support.",
   "editions": {
     "mobile": {
       "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.17.0/movies47-mobile.apk",
-      "sha256": "eba90d4ce62295e2c94353d08b2afb31e2fc4fcfb61075b3a845f5deb3f4de53",
+      "sha256": "0a67537f073db57d01231a6c97f85ce7cd4610e60ca655a813d3b312efcd0071",
       "size": 29312578
     },
     "tv": {
       "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.17.0/movies47-tv.apk",
-      "sha256": "a654b1e6b4c54965dadae904f6ea580b38493a3e60fdb9f966c096d1e4e852a9",
+      "sha256": "87d780d432111d6c86f6cb4e59e5596e2d0597cd8fccecf8d066795817cd978f",
       "size": 29312578
     }
   },
