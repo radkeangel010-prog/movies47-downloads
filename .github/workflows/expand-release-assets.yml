@@ -1,0 +1,30 @@
+name: Verify and expand draft release assets
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        required: true
+        description: Existing unpublished release tag
+      bundle:
+        required: true
+        description: Signed compressed transport asset
+      sha256:
+        required: true
+        description: Frozen local transport SHA-256
+permissions:
+  contents: write
+jobs:
+  expand:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify signed files and retain draft state
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_TAG: ${{ inputs.tag }}
+          INPUT_BUNDLE: ${{ inputs.bundle }}
+          INPUT_SHA256: ${{ inputs.sha256 }}
+        run: python3 scripts/expand_release_assets.py
