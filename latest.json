@@ -1,17 +1,61 @@
 {
-  "versionCode": 35,
-  "versionName": "1.17.0",
-  "notes": "- Keep the existing package/signing identity and user-confirmed in-app updates.\n- Official HTTPS metadata/APK sources and redirects; package, certificate, SHA256, size and expected-version verification before installing.\n- Show release notes before downloading; administrator requests ask Check now/Later.\n- Explain essential connections before activation/library traffic. Optional diagnostics start off and can be changed in Settings; no new MAC collection.\n- Server enforces the diagnostic choice. API36 with Android6 minimum retained; pinned dependency security patch.\n\n- Preserve the selected app language after orientation/configuration changes on older Android devices.\n\n- Privacy Back/Cancel cleans up correctly; readable administrator actions and clear TV focus outlines.\n\nPlay Protect's reported harmful-app classification remains unresolved. This release is not Google clearance. Keep Play Protect enabled; do not override a harmful-app warning. Capture its More details text and the exact version if blocked. Physical UHD/audio behavior still needs device measurements; this phase does not promise new 4K/8K support.",
+  "versionCode": 36,
+  "versionName": "1.18.0",
+  "notes": "Movies47 1.18.0 focuses on size, storage and loading.\n\n- Separate CPU-specific Mobile/TV APKs, optimized release code and resource shrinking; all supported audio formats retained.\n- Bounded artwork, detail and guide caches. Settings → Storage & cache shows usage and safely clears disposable files while keeping activation, playlists, profiles, favorites, history and resume positions.\n- Large playlists load in background batches; the first usable page can appear before the full first import completes. Failed refreshes preserve the existing library.\n- First-time playlist setup opens the existing profile chooser once; existing profiles stay intact.\n- Actual 8K format and hardware-capability checks, SurfaceView preference, and a clear unsupported-hardware explanation. Physical Xiaomi/J5 8K smoothness remains to be tested.\n- Older Android catalog refresh cleanup and software-codec selection corrections; bounded recovery when video is stuck despite buffered data, with the patient movie-resume path retained.\n- Same package/signing identity and verified, user-confirmed official HTTPS updater.\n\nInstall over your current matching Mobile or TV edition. The universal files are the compatibility option and are used by older in-app updaters. For the smallest manual download choose your device's supported CPU ABI, not its brand or Android version. Version 1.18 can choose an ABI-specific asset for future updates. Do not uninstall or clear Android app data.\n\nThe owner reported no Play Protect block on 1.17.0; this is not Google clearance. Keep Play Protect enabled. Performance measurements use disposable emulators and do not certify physical 8K playback.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.17.0/movies47-mobile.apk",
-      "sha256": "19a4e2d844f29970ca7144da6d8b15ed55f2dbde44c8938672530235b5cba63c",
-      "size": 29312578
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile.apk",
+      "size": 25885550,
+      "sha256": "8c2b3939c696b1c46a996d0ee4ee2443e62ee5f97ae8183c6d7d88dcae635ab6",
+      "abis": {
+        "armeabi-v7a": {
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile-armeabi-v7a.apk",
+          "size": 7318166,
+          "sha256": "dec6dbbb2679eeb6f102fa219eafe1d24963c5f1938d5893c66cb45fcaac54c5"
+        },
+        "arm64-v8a": {
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile-arm64-v8a.apk",
+          "size": 8305300,
+          "sha256": "dd5797371578927b4322b910301d8465e0c3bc59a93ab679fa6a09fd2b22e18a"
+        },
+        "x86": {
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile-x86.apk",
+          "size": 6953614,
+          "sha256": "196b1a46567c8c1636e3345b07102b4ffdfc0700a78b741afb3f645353bbdc91"
+        },
+        "x86_64": {
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile-x86_64.apk",
+          "size": 8075921,
+          "sha256": "fe319a3bdfe31bfc5495ce05588736c89c3d8468f0e017e0844bf5fbc5586c67"
+        }
+      }
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.17.0/movies47-tv.apk",
-      "sha256": "2b02f444756c60e0cf579757a91c2bbd6304b07c448414aedd9719a42b29b9e8",
-      "size": 29312578
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv.apk",
+      "size": 25901934,
+      "sha256": "061574b0a131a0be3686f542115e39282ba4d2853eab75671b5070535ab25f01",
+      "abis": {
+        "armeabi-v7a": {
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv-armeabi-v7a.apk",
+          "size": 7334550,
+          "sha256": "c42cbe47068f82e4e02fa1a94564c8279606c9ec021e5426713958afb1ae42af"
+        },
+        "arm64-v8a": {
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv-arm64-v8a.apk",
+          "size": 8321684,
+          "sha256": "9ae431a685e8eabb4f0e0f0dcf3df96d29572d55760e60225db4353b12f7f07c"
+        },
+        "x86": {
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv-x86.apk",
+          "size": 6969998,
+          "sha256": "83979c181b653b1beac971a7db669ff683d7eacdb8ae1367cc56e26124f6a30a"
+        },
+        "x86_64": {
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv-x86_64.apk",
+          "size": 8092305,
+          "sha256": "d951e61e9f51f1414b91678ea4edf5dc8aee135db040c9f3aa0a4a3a3aab34c7"
+        }
+      }
     }
   },
   "platforms": {
