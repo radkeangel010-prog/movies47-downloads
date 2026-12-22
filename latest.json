@@ -1,17 +1,17 @@
 {
-  "versionCode": 34,
-  "versionName": "1.16.0",
-  "notes": "More room for featured cards; one bottom category action and full-height categories in short landscape windows. Automatic video decoding prefers hardware after format ranking. Optional audio boost and one-time memory-based mode setup. Keep Play Protect enabled; its reported classification remains unresolved.",
+  "versionCode": 35,
+  "versionName": "1.17.0",
+  "notes": "- Keep the existing package/signing identity and user-confirmed in-app updates.\n- Official HTTPS metadata/APK sources and redirects; package, certificate, SHA256, size and expected-version verification before installing.\n- Show release notes before downloading; administrator requests ask Check now/Later.\n- Explain essential connections before activation/library traffic. Optional diagnostics start off and can be changed in Settings; no new MAC collection.\n- Server enforces the diagnostic choice. API36 with Android6 minimum retained; pinned dependency security patch.\n\nPlay Protect's reported harmful-app classification remains unresolved. This release is not Google clearance. Keep Play Protect enabled; do not override a harmful-app warning. Capture its More details text and the exact version if blocked. Physical UHD/audio behavior still needs device measurements; this phase does not promise new 4K/8K support.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.16.0/movies47-mobile.apk",
-      "sha256": "b135935addf324c44d27899b4fa6c60b86f89e5eaf94f1b641adb5f5b7a955be",
-      "size": 29226562
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.17.0/movies47-mobile.apk",
+      "sha256": "eba90d4ce62295e2c94353d08b2afb31e2fc4fcfb61075b3a845f5deb3f4de53",
+      "size": 29312578
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.16.0/movies47-tv.apk",
-      "sha256": "a8ec23520848fac656a75e2c388a2271a5c815aa4f5d682eb62ad5caaa2db620",
-      "size": 29226562
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.17.0/movies47-tv.apk",
+      "sha256": "a654b1e6b4c54965dadae904f6ea580b38493a3e60fdb9f966c096d1e4e852a9",
+      "size": 29312578
     }
   },
   "platforms": {
