@@ -1,59 +1,59 @@
 {
-  "versionCode": 36,
-  "versionName": "1.18.0",
-  "notes": "Movies47 1.18.0 focuses on size, storage and loading.\n\n- Separate CPU-specific Mobile/TV APKs, optimized release code and resource shrinking; all supported audio formats retained.\n- Bounded artwork, detail and guide caches. Settings → Storage & cache shows usage and safely clears disposable files while keeping activation, playlists, profiles, favorites, history and resume positions.\n- Large playlists load in background batches; the first usable page can appear before the full first import completes. Failed refreshes preserve the existing library.\n- First-time playlist setup opens the existing profile chooser once; existing profiles stay intact.\n- Actual 8K format and hardware-capability checks, SurfaceView preference, and a clear unsupported-hardware explanation. Physical Xiaomi/J5 8K smoothness remains to be tested.\n- Older Android catalog refresh cleanup and software-codec selection corrections; bounded recovery when video is stuck despite buffered data, with the patient movie-resume path retained.\n- Same package/signing identity and verified, user-confirmed official HTTPS updater.\n\nInstall over your current matching Mobile or TV edition. The universal files are the compatibility option and are used by older in-app updaters. For the smallest manual download choose your device's supported CPU ABI, not its brand or Android version. Version 1.18 can choose an ABI-specific asset for future updates. Do not uninstall or clear Android app data.\n\nThe owner reported no Play Protect block on 1.17.0; this is not Google clearance. Keep Play Protect enabled. Performance measurements use disposable emulators and do not certify physical 8K playback.",
+  "versionCode": 37,
+  "versionName": "1.18.1",
+  "notes": "Movies47 1.18.1 focuses on faster playlist loading and more reliable live playback.\n\n- Large playlists refresh in the background while saved titles remain available. View progress or cancel the refresh without losing your library.\n- Reduced temporary storage use during imports and unnecessary work when switching sections or refreshing unchanged playlists.\n- Live TV can recover from temporary connection interruptions, with a limited number of automatic retries. Channel changes release the previous player first.\n- Smaller downloads matched to your device's CPU. Settings → Storage & cache clears temporary files without deleting your library.\n- Activation, playlists, profiles, favorites, history, resume positions, audio support and update security checks are preserved.\n\nInstall over your existing Mobile or TV app; do not uninstall or clear app data. The package name and signing key are unchanged. Downloads still use the official HTTPS source, verify the APK and require your confirmation. Keep Play Protect enabled.\n\nThis release passed emulator and controlled-network checks. Xiaomi TV and JUSYEA J5 testing is still needed to confirm physical playback speed, 2160p/8K support and Play Protect acceptance.",
   "editions": {
     "mobile": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile.apk",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-mobile.apk",
       "size": 25885550,
-      "sha256": "8c2b3939c696b1c46a996d0ee4ee2443e62ee5f97ae8183c6d7d88dcae635ab6",
+      "sha256": "395226e3f8a38090612d8b0d0d9fd376dca0cf5b2090beb743a5daaead640dc3",
       "abis": {
         "armeabi-v7a": {
-          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile-armeabi-v7a.apk",
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-mobile-armeabi-v7a.apk",
           "size": 7318166,
-          "sha256": "dec6dbbb2679eeb6f102fa219eafe1d24963c5f1938d5893c66cb45fcaac54c5"
+          "sha256": "ec90bad648569420a8b5b0a339a5011b71ea3af77fc92f603fd22d3a5fe83937"
         },
         "arm64-v8a": {
-          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile-arm64-v8a.apk",
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-mobile-arm64-v8a.apk",
           "size": 8305300,
-          "sha256": "dd5797371578927b4322b910301d8465e0c3bc59a93ab679fa6a09fd2b22e18a"
+          "sha256": "3b7f58d7d1b75e57da5befd0ef02dad9dd09c11ca7bca7b85f6a859b91cf66df"
         },
         "x86": {
-          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile-x86.apk",
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-mobile-x86.apk",
           "size": 6953614,
-          "sha256": "196b1a46567c8c1636e3345b07102b4ffdfc0700a78b741afb3f645353bbdc91"
+          "sha256": "6034dffe9c286c7d514b3a0dff03641c56919c65aa698c2b2c48043de2f57dd4"
         },
         "x86_64": {
-          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-mobile-x86_64.apk",
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-mobile-x86_64.apk",
           "size": 8075921,
-          "sha256": "fe319a3bdfe31bfc5495ce05588736c89c3d8468f0e017e0844bf5fbc5586c67"
+          "sha256": "830348f90702758ef79bf6cb4903254f2aa286dc072b7333c039bcbe9cc8b77d"
         }
       }
     },
     "tv": {
-      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv.apk",
-      "size": 25901934,
-      "sha256": "061574b0a131a0be3686f542115e39282ba4d2853eab75671b5070535ab25f01",
+      "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-tv.apk",
+      "size": 25918318,
+      "sha256": "6f7854715ba6ca1da00940d5d8129e5bdc3cedf4d5499f4accf33b5dc597bb57",
       "abis": {
         "armeabi-v7a": {
-          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv-armeabi-v7a.apk",
-          "size": 7334550,
-          "sha256": "c42cbe47068f82e4e02fa1a94564c8279606c9ec021e5426713958afb1ae42af"
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-tv-armeabi-v7a.apk",
+          "size": 7350934,
+          "sha256": "742d134006a1c6b55e2697d83270c5c07bfe4cad6d266b5d32cf9e6e933974b8"
         },
         "arm64-v8a": {
-          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv-arm64-v8a.apk",
-          "size": 8321684,
-          "sha256": "9ae431a685e8eabb4f0e0f0dcf3df96d29572d55760e60225db4353b12f7f07c"
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-tv-arm64-v8a.apk",
+          "size": 8338068,
+          "sha256": "285b1e9f10358f1ce246dcb4fb7a5ed9369d24848f4a722028c54ee65367a665"
         },
         "x86": {
-          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv-x86.apk",
-          "size": 6969998,
-          "sha256": "83979c181b653b1beac971a7db669ff683d7eacdb8ae1367cc56e26124f6a30a"
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-tv-x86.apk",
+          "size": 6986382,
+          "sha256": "eb70b00c0620339fea54a7fb292853799510f9fd2609521a0ab2b39bc48b221f"
         },
         "x86_64": {
-          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.0/movies47-tv-x86_64.apk",
-          "size": 8092305,
-          "sha256": "d951e61e9f51f1414b91678ea4edf5dc8aee135db040c9f3aa0a4a3a3aab34c7"
+          "url": "https://github.com/radkeangel010-prog/movies47-downloads/releases/download/v1.18.1/movies47-tv-x86_64.apk",
+          "size": 8108689,
+          "sha256": "861c855af1bc4a0f8e211905452f20f5434562c2eb2ac9a1971f67651217fb94"
         }
       }
     }
